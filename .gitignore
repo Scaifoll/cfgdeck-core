@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.cfg
+*.vcfg
+*.vdf
